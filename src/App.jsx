@@ -63,15 +63,14 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-slate-50 flex items-center justify-center px-4">
+    <div className="h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-slate-50 flex items-center justify-center px-4">
       <div className="w-full max-w-md rounded-3xl border border-slate-800 bg-slate-950/70 shadow-2xl shadow-slate-950/60 backdrop-blur-lg p-6 sm:p-8 space-y-6">
         <header className="space-y-2">
           <p className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            Instant QR generator
+            SM QR Generator
           </p>
           <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight">
-            Create a QR code in seconds
+            SM QR Generator
           </h1>
           <p className="text-sm text-slate-400">
             Paste any text or URL and generate a clean, downloadable QR code
@@ -109,7 +108,7 @@ function App() {
           <div className="flex flex-wrap gap-3">
             <button
               type="button"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-4 py-2.5 text-sm font-medium text-emerald-950 shadow-lg shadow-emerald-500/35 transition hover:bg-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:bg-emerald-500/40 disabled:text-emerald-900/60"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-4 py-2.5 text-sm font-medium text-emerald-950 shadow-lg shadow-emerald-500/35 transition hover:bg-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:bg-emerald-500/40 disabled:text-emerald-900/60 disabled:opacity-60"
               onClick={generateQR}
               disabled={!text.trim()}
             >
@@ -117,7 +116,7 @@ function App() {
             </button>
             <button
               type="button"
-              className="inline-flex items-center justify-center rounded-2xl border border-slate-700 bg-slate-900/40 px-4 py-2.5 text-sm font-medium text-slate-200 shadow-sm transition hover:border-slate-500 hover:bg-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:border-slate-800 disabled:text-slate-500"
+              className="inline-flex items-center justify-center rounded-2xl border border-slate-700 bg-slate-900/40 px-4 py-2.5 text-sm font-medium text-slate-200 shadow-sm transition hover:border-slate-500 hover:bg-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:border-slate-800 disabled:text-slate-500 disabled:opacity-50"
               onClick={clearAll}
               disabled={!text && !qrCodeData}
             >
@@ -158,7 +157,7 @@ function App() {
         <footer className="space-y-3">
           <button
             type="button"
-            className="flex w-full items-center justify-center gap-2 rounded-2xl bg-slate-100 px-4 py-3 text-sm font-semibold text-slate-950 shadow-md shadow-slate-950/40 transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-100 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-600"
+              className="flex w-full items-center justify-center gap-2 rounded-2xl bg-slate-100 px-4 py-3 text-sm font-semibold text-slate-950 shadow-md shadow-slate-950/40 transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-100 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-600 disabled:opacity-60"
             onClick={downloadQR}
             disabled={!qrCodeData}
           >
